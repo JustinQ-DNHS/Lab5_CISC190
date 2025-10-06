@@ -1,0 +1,8 @@
+Enter a whole number greater than 2(ie 19) to test if prime
+8
+8 is not prime :(
+Do you want to test another number? (y/n) y
+Enter a whole number greater than 2(ie 19) to test if prime
+19
+19 is prime!
+Do you want to test another number? (y/n) n
